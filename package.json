@@ -1,0 +1,25 @@
+{
+  "name": "exemplo_selenium_web_driver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fmsouza7/Exemplo_Selenium_Web_Driver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/fmsouza7/Exemplo_Selenium_Web_Driver/issues"
+  },
+  "homepage": "https://github.com/fmsouza7/Exemplo_Selenium_Web_Driver#readme",
+  "dependencies": {
+    "mocha": "^11.7.5",
+    "selenium-webdriver": "^4.44.0"
+  }
+}
